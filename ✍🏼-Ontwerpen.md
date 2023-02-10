@@ -1,5 +1,6 @@
 ## Desktop Design
-
+Nadat we ons gesprek hebben gehad bij The Valley kregen we wat materiaal dat we mochten/moesten gebruiken.
+Een van de aa
 <img src="https://user-images.githubusercontent.com/112860052/216361944-f17c465e-3fdf-4622-9ad4-ce45122e0164.jpg" width="40%" align="right">
 
 ## Mobiele Design 
