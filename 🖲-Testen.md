@@ -1,1 +1,1 @@
-ad
+Deze website heb ik niet volledig afgekregen, hierdoor mis ik ook wat interacties waar die ik goed had kunnen testen. Ik heb nu vooral getest of heb allemaal er goed uit zag op mobiel formaat. Ik was bezig met het responsive maken van de pagina alleen heb ik dat niet af gekregen. De test fase is in dit project dus niet heel veel gebruikt. Ik heb wel wat verschillende dingen geprobeerd om de tekst op een afbeelding te krijgen en dat is mij uit eindelijk na wat experimenteren en hulp vragen toch wel gelukt.
