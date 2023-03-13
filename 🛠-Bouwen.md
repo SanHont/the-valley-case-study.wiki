@@ -12,4 +12,4 @@ Ik heb ook verschillende fonts ingeladen aangezien de website ook verschillende 
 
 <img src="https://user-images.githubusercontent.com/112860052/224688881-3644b2f0-9177-4eff-af75-8407b4d30312.png" width="30%">
 
-Voor de rest is het heel simpel hoe ik de website heb opgebouwd, ik heb gewoon html sections 
+Voor de rest is het heel simpel hoe ik de website heb opgebouwd, ik heb gewoon html sections gemaakt zodat ik de pagina duidelijk kon in delen. De namen die ik voor deze sections heb gebruikt waren ook zo in de design benoemd. Dit is voor mij maar ook voor de rest makkelijker te begrijpen wat wat is. Verder heb ik alles opgemaakt met CSS. Ik heb deze keer geen JavaScript gebruikt.
